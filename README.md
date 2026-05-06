@@ -3,7 +3,6 @@
 ## 👓B.S. : BMSTU - Optomechanics 👓
 ## 💪M.S. : Skoltech - Photonics and Quantum Materials💪
 ## 🔭I’m interested in🔭:
-- Computer vision
 - RecSys
 - Classical Machine Learning
 - Quantum Inspired Alghorithms (QUBO optimization)
